@@ -19,16 +19,16 @@ This digital garden is where I grow my ideas, experiment with new technologies a
 
 ## 🌱 My journey
 
-- **2021** — Started coding, back when Stack Overflow was my best friend and AI wasn't writing my code.
-- **2022** — Web & Mobile Web Developer — Level 5
-- **2023** — Application Designer & Developer — Level 6
-- **2025** — IT & Information Systems Expert — Level 7 (Master’s level)
+- **2021** - Started coding, back when Stack Overflow was my best friend and AI wasn't writing my code.
+- **2022** - Web & Mobile Web Developer — Level 5
+- **2023** - Application Designer & Developer — Level 6
+- **2025** - IT & Information Systems Expert — Level 7 (Master’s level)
 
 ## 🪴 My Projects
 
 For nearly four years, I worked on applications hosted on my company's private GitLab.
 
-I'm now building my own portfolio of personal projects to showcase my skills, explore new ideas, and challenge myself along the way.
+I'm now building my own portfolio of personal projects to showcase my skills, explore new ideas and challenge myself along the way.
 
 *More to come, one project at a time.*
 
@@ -36,7 +36,7 @@ I'm now building my own portfolio of personal projects to showcase my skills, ex
 
 When I'm not coding, you'll probably find me experimenting in the kitchen, playing chess, getting lost in a good book, or capturing little moments through my camera.
 
-I'm also a gaming enthusiast, a matcha lover, and a proud cat mom to two furry debugging assistants, Tsuna and Nami (yes, together they make a tsunami).
+I'm also a gaming enthusiast, a matcha lover and a proud cat mom to two furry debugging assistants, Tsuna and Nami (yes, together they make a tsunami).
 
 ## Let's Connect
 
